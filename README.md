@@ -9,6 +9,8 @@ See what's eating your disk — as a tree, a treemap, a top-files list, a file-t
 
 [![CI](https://github.com/MrHakan/FolderLens/actions/workflows/ci.yml/badge.svg)](https://github.com/MrHakan/FolderLens/actions/workflows/ci.yml)
 [![Release](https://github.com/MrHakan/FolderLens/actions/workflows/release.yml/badge.svg)](https://github.com/MrHakan/FolderLens/actions/workflows/release.yml)
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/FolderLens/total?style=for-the-badge&logo=github&label=downloads&color=eab308)](https://github.com/MrHakan/FolderLens/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/FolderLens?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/FolderLens/releases/latest)
 
 </div>
 
